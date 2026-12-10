@@ -1,0 +1,18 @@
+HOW TO RUN THE OMNIGROW WEBSITE ON YOUR COMPUTER
+
+Easiest: double-click start-website.bat
+  - The first time it installs packages (needs internet, about a minute).
+  - Your browser opens at http://localhost:5173
+  - Keep the black window open while you use the site. Close it to stop.
+
+Or from a terminal in this folder:
+  npm install
+  npm run dev
+
+Where to change things:
+  - Demo calendar link, sales email, social links: src\lib\links.ts
+  - Page content and sections: src\pages\Home.tsx
+  - Colours and animations: src\site.css
+  - Photos: public\images
+
+To build the files for your web host: npm run build  (output goes to the dist folder)
