@@ -5,7 +5,7 @@ export const SALES_EMAIL = 'SalesnServices@omnigrowcom.in';
 // TODO: replace remaining placeholder profile links
 export const SOCIAL = {
   linkedin: 'https://www.linkedin.com/company/omnigrowsaas/',
-  instagram: '#',
+  instagram: 'https://www.instagram.com/omnigrow_in/',
   x: 'https://x.com/Omnigrow_IN',
   youtube: '#',
 };
